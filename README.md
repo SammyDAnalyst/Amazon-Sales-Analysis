@@ -38,8 +38,15 @@ Project Files
 - Amazon Sales Dashboard 2.PNG: Additional dashboard visualization.
 
 Dashboard Preview
-Amazon Sales Dashboard: Amazon Sales Dashboard
-Amazon Sales Dashboard 2: Additional Amazon Sales Dashboard
+## Dashboard Preview
+
+### Amazon Sales Dashboard
+
+![Amazon Sales Dashboard](./Amazon%20Sales%20Dashboard.PNG)
+
+### Amazon Sales Dashboard - Additional View
+
+![Amazon Sales Dashboard 2](./Amazon%20Sales%20Dashboard%202.PNG)
 
 Conclusion
 This project demonstrates how Microsoft Excel can be used to analyse large datasets, identify business trends, monitor sales performance, and communicate insights through data visualization.
